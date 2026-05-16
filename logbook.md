@@ -49,3 +49,31 @@ Valde att använda VSCode för dokumentation och Git-hantering.
 # Del 10 — Råd och stöd
 
 # Del 11 — Reflektera över din miljö
+# Del 3 – Linuxinstallation och grundkonfiguration
+
+## Genomförda moment
+- Installerade Red Hat Enterprise Linux 9 i VMware Workstation
+- Skapade manuell partitionering:
+  - /boot/efi
+  - /boot
+  - /
+  - /home
+  - swap
+- Konfigurerade hostname:
+  srv-linux01.bjorklunda.lokal
+- Konfigurerade nätverk och SSH
+- Verifierade systeminformation och lagring
+
+## Skärmdumpar
+
+### Screenshot #1
+![Screenshot 1](screenshots/screenshot-01.png)
+
+### Screenshot #2
+![Screenshot 2](screenshots/screenshot-02.png)
+
+### Screenshot #3
+![Screenshot 3](screenshots/screenshot-03.png)
+
+### Screenshot #4
+![Screenshot 4](screenshots/screenshot-04.png)
